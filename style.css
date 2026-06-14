@@ -1,0 +1,119 @@
+*{box-sizing:border-box}
+.nav-bar{
+    
+    margin:32px 0px;
+background-color: black;
+}
+.nav{
+    display: flex;
+    padding: 20px;
+    font-size: 20px;
+    border-radius: 8px;
+    background-color: black;
+    gap: 50px;
+    color: blanchedalmond;
+    font-weight: bold;
+    align-items: center;
+    flex-direction: column;
+    
+    text-decoration: none;
+} .nav :hover{
+    color: rgb(5, 5, 241);
+    background-color:rgb(245, 245, 10);
+    border-radius: 8px;
+}   
+
+.about-box{
+    display:flex;
+    gap:30px;
+
+
+}
+.web{
+    color: white;  
+}
+body{
+    background-color: gray;
+}
+
+.about{
+padding: 20px;
+font-size: 15px;
+font-weight: bold;
+color:black;
+background-color: rgb(224, 143, 224);
+border-radius: 24px;
+width: 250px;
+}
+
+
+.header-box{
+
+    color: blue;
+    margin: 2px;
+    padding: 5px;
+ border-radius:10px;
+    background-color:rgb(241, 95, 241);
+}
+.web{
+    font-size: 16px;
+}
+.btn{
+    background-color: darkslategray;
+    color: aliceblue;
+}
+.btn:hover{
+    color:black;
+    background-color: whitesmoke;
+}
+.card{
+    font-size: 12px;
+    color: black;
+    font-weight: bold;
+    list-style: none;
+    background-color: rgb(223, 201, 223);
+    border-radius: 8px;
+    padding: 14px;
+    
+}
+.card-box{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+.form{
+    background-color: black;
+    color: burlywood;
+}
+.form:hover{
+    color:blue;
+    background-color: whitesmoke;
+    border: 2px solid rgb(87, 77, 77);
+}
+
+@media(min-width:600px){
+    
+ .web{
+    font-size: 20px;
+ } 
+ 
+.nav{
+    font-size: 20px;
+    flex-direction: row;
+    background-color:rgb(66, 53, 53);
+}
+.web{
+    font-size: 14px;
+    background-color:black
+}
+.card-box{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+}
+}
+@media(min-width: 1024px){
+    .card-box{
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+
